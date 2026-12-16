@@ -1,5 +1,4 @@
 🤖 AI Chatbot (Gemini + Flask)
-
 A web-based AI chatbot powered by Google Gemini API, built with Flask, and deployed online using Render.
 The chatbot supports conversation memory, chat history, markdown responses, and a responsive chat interface.
 
