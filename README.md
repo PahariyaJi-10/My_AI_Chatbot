@@ -6,7 +6,6 @@ The chatbot supports conversation memory, chat history, markdown responses, and 
 https://my-ai-chatbot-1-n3w0.onrender.com
 
 🚀 Features
-
 💬 AI Chat Interface – Ask questions and receive intelligent responses from Gemini AI.
 
 🧠 Conversation Memory – The chatbot remembers previous messages to maintain context.
